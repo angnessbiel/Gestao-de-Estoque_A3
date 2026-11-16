@@ -1,0 +1,13 @@
+# Normaliza o fim de linha: os arquivos são gravados com LF em qualquer sistema.
+# Sem isso, um clone no Windows com core.autocrlf=true quebra o lint (prettier/prettier).
+* text=auto eol=lf
+
+# Binários não devem ser convertidos nem tratados como texto.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
