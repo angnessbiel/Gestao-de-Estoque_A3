@@ -5,6 +5,21 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto usa
 [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [0.2.0] — 2026-11-13
+
+### Adicionado
+
+- Schema do Postgres com tabelas, índices, triggers de estoque e políticas de RLS.
+- Cliente Supabase tipado, middlewares de sessão e tipos gerados do banco.
+- Camada de dados com React Query, validação Zod, cálculo de status e exportação CSV.
+- Telas lendo do banco com estados de carregamento, lista vazia e erro de acesso.
+- Seed de demonstração com funcionários, produtos e movimentações.
+
+### Limitações conhecidas
+
+- Sem login, o RLS bloqueia as consultas: as telas mostram um aviso em vez dos dados.
+- Os formulários de cadastro e de movimentação ainda não existem.
+
 ## [0.1.0] — 2026-11-13
 
 ### Adicionado
