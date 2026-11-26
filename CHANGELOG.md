@@ -5,6 +5,22 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto usa
 [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [0.3.0] — 2026-11-13
+
+### Adicionado
+
+- Login, cadastro e logout com Supabase Auth.
+- Proteção das rotas privadas e redirecionamento para a tela de acesso.
+- Painel com indicadores reais, produtos para repor e últimas movimentações.
+- Cadastro de funcionários com busca, edição e exclusão protegida por histórico.
+- Testes de rotas privadas e das validações de funcionário e movimentação.
+- Documentação do fluxo de autenticação.
+
+### Limitações conhecidas
+
+- Produtos, movimentações e relatórios continuam apenas em modo de visualização.
+- O cadastro de produto e o lançamento de entradas e saídas entram na entrega 4.
+
 ## [0.2.0] — 2026-11-13
 
 ### Adicionado
