@@ -5,6 +5,25 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto usa
 [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.0.0] — 2026-11-13
+
+### Adicionado
+
+- Catálogo de produtos com cadastro, edição, filtros, ordenação, status e exclusão.
+- Lançamento de entradas e saídas com responsável, observação e saldo projetado.
+- Bloqueio de saída maior que o estoque, tanto na interface quanto no banco.
+- Relatórios de inventário, alertas de reposição e movimentações por período.
+- Exportação de estoque e movimentações em CSV compatível com Excel.
+- Guia de contribuição e documentação final da versão.
+
+### Alterado
+
+- Versão do projeto atualizada para 1.0.0.
+
+### Limitações conhecidas
+
+- Nenhuma limitação funcional conhecida.
+
 ## [0.3.0] — 2026-11-13
 
 ### Adicionado
