@@ -40,6 +40,18 @@ export const movementSchema = z.object({
   id_funcionario: z.coerce.number().int().positive("Selecione o funcionário"),
   tipo: z.enum(["entrada", "saida"]),
   quantidade: z.coerce.number().int().positive("Quantidade deve ser maior que zero").max(1e9),
+  fornecedor: z
+    .string()
+    .trim()
+    .max(150)
+    .optional()
+    .transform((v) => v || null),
+  destinatario: z
+    .string()
+    .trim()
+    .max(150)
+    .optional()
+    .transform((v) => v || null),
   observacao: z.string().trim().max(300).optional().default(""),
 });
 

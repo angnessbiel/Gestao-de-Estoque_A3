@@ -61,6 +61,8 @@ function Movimentacoes() {
         (!s ||
           (m.produto?.nome ?? "").toLowerCase().includes(s) ||
           (m.funcionario?.nome ?? "").toLowerCase().includes(s) ||
+          (m.fornecedor ?? "").toLowerCase().includes(s) ||
+          (m.destinatario ?? "").toLowerCase().includes(s) ||
           (m.observacao ?? "").toLowerCase().includes(s)),
     );
   }, [moves, filtro, search]);
@@ -71,9 +73,12 @@ function Movimentacoes() {
       if (!parsed.success) throw new Error(parsed.error.issues[0]?.message);
       const { error } = await supabase.from("movimentacao").insert(parsed.data);
       if (error) throw error;
-      // mantém produto e funcionário para lançamentos em sequência; limpa só quantidade e observação
+      // mantém produto e funcionário para lançamentos em sequência; limpa os campos livres
       setQtd("");
-      (form.elements.namedItem("observacao") as HTMLInputElement).value = "";
+      for (const name of ["fornecedor", "destinatario", "observacao"]) {
+        const el = form.elements.namedItem(name);
+        if (el instanceof HTMLInputElement) el.value = "";
+      }
     },
     onSuccess: () => {
       toast.success(tipo === "entrada" ? "Entrada registrada" : "Saída registrada");
@@ -130,7 +135,7 @@ function Movimentacoes() {
             })}
           </div>
         </div>
-        <div className="grid gap-4 p-4 md:grid-cols-[2fr_1.5fr_1fr_2fr_auto] md:items-start">
+        <div className="grid gap-4 p-4 md:grid-cols-[2fr_1.5fr_1fr_1.5fr_2fr_auto] md:items-start">
           <div className="space-y-1.5">
             <Label htmlFor="id_produto">Produto</Label>
             <select
@@ -210,6 +215,19 @@ function Movimentacoes() {
             )}
           </div>
           <div className="space-y-1.5">
+            <Label htmlFor="origem">
+              {tipo === "entrada" ? "Fornecedor" : "Destinatário"}{" "}
+              <span className="font-normal text-muted-foreground">(opcional)</span>
+            </Label>
+            <Input
+              key={tipo}
+              id="origem"
+              name={tipo === "entrada" ? "fornecedor" : "destinatario"}
+              maxLength={150}
+              placeholder={tipo === "entrada" ? "Quem entregou" : "Quem recebeu"}
+            />
+          </div>
+          <div className="space-y-1.5">
             <Label htmlFor="observacao">
               Observação <span className="font-normal text-muted-foreground">(opcional)</span>
             </Label>
@@ -274,19 +292,20 @@ function Movimentacoes() {
               <th className="th-cell">Tipo</th>
               <th className="th-cell text-right">Qtd.</th>
               <th className="th-cell">Responsável</th>
+              <th className="th-cell">Fornecedor/Destinatário</th>
               <th className="th-cell">Observação</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-border">
             {moves.length === 0 && (
               <EmptyRow
-                colSpan={6}
+                colSpan={7}
                 title="Nenhuma movimentação ainda"
                 hint="Os lançamentos feitos acima aparecem aqui, do mais recente para o mais antigo."
               />
             )}
             {moves.length > 0 && lista.length === 0 && (
-              <EmptyRow colSpan={6} title="Nada encontrado com esses filtros" />
+              <EmptyRow colSpan={7} title="Nada encontrado com esses filtros" />
             )}
             {lista.map((m) => (
               <tr key={m.id_movimentacao} className="transition-colors hover:bg-muted/50">
@@ -316,6 +335,9 @@ function Movimentacoes() {
                   {m.quantidade.toLocaleString("pt-BR")}
                 </td>
                 <td className="px-3 py-2">{m.funcionario?.nome}</td>
+                <td className="max-w-[12rem] truncate px-3 py-2 text-muted-foreground">
+                  {m.fornecedor || m.destinatario || "—"}
+                </td>
                 <td
                   className="max-w-[18rem] truncate px-3 py-2 text-muted-foreground"
                   title={m.observacao ?? undefined}

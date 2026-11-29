@@ -2,6 +2,13 @@
 import { createClient } from "@supabase/supabase-js";
 import type { Database } from "./types";
 
+// Remove barras finais sem regex: o padrao antico backtracked em cada barra da URL.
+function stripTrailingSlashes(value: string): string {
+  let end = value.length;
+  while (end > 0 && value[end - 1] === "/") end--;
+  return value.slice(0, end);
+}
+
 function isNewSupabaseApiKey(value: string): boolean {
   return value.startsWith("sb_publishable_") || value.startsWith("sb_secret_");
 }
@@ -9,7 +16,8 @@ function isNewSupabaseApiKey(value: string): boolean {
 // The public URL can be reachable only from the browser, so server requests go to the runtime URL of the same backend.
 function serverSupabaseUrl(publicUrl: string, supabaseKey: string): string | undefined {
   if (typeof window !== "undefined" || typeof process === "undefined") return undefined;
-  const serverUrl = process.env["SUPABASE_URL"]?.replace(/\/+$/, "");
+  const rawServerUrl = process.env["SUPABASE_URL"];
+  const serverUrl = rawServerUrl ? stripTrailingSlashes(rawServerUrl) : undefined;
   if (
     !serverUrl ||
     serverUrl === publicUrl ||
@@ -20,7 +28,7 @@ function serverSupabaseUrl(publicUrl: string, supabaseKey: string): string | und
 }
 
 function createSupabaseFetch(supabaseUrl: string, supabaseKey: string): typeof fetch {
-  const publicUrl = supabaseUrl.replace(/\/+$/, "");
+  const publicUrl = stripTrailingSlashes(supabaseUrl);
   const serverUrl = serverSupabaseUrl(publicUrl, supabaseKey);
   return (input, init) => {
     const headers = new Headers(

@@ -13,6 +13,7 @@ export type Database = {
           cpf: string;
           funcao: string;
           id_funcionario: number;
+          login: string | null;
           nome: string;
           telefone: string | null;
         };
@@ -20,6 +21,7 @@ export type Database = {
           cpf: string;
           funcao: string;
           id_funcionario?: number;
+          login?: string | null;
           nome: string;
           telefone?: string | null;
         };
@@ -27,6 +29,7 @@ export type Database = {
           cpf?: string;
           funcao?: string;
           id_funcionario?: number;
+          login?: string | null;
           nome?: string;
           telefone?: string | null;
         };
@@ -88,6 +91,8 @@ export type Database = {
       movimentacao: {
         Row: {
           datamov: string;
+          destinatario: string | null;
+          fornecedor: string | null;
           id_funcionario: number;
           id_movimentacao: number;
           id_produto: number;
@@ -97,6 +102,8 @@ export type Database = {
         };
         Insert: {
           datamov?: string;
+          destinatario?: string | null;
+          fornecedor?: string | null;
           id_funcionario: number;
           id_movimentacao?: number;
           id_produto: number;
@@ -106,6 +113,8 @@ export type Database = {
         };
         Update: {
           datamov?: string;
+          destinatario?: string | null;
+          fornecedor?: string | null;
           id_funcionario?: number;
           id_movimentacao?: number;
           id_produto?: number;
@@ -127,6 +136,38 @@ export type Database = {
             isOneToOne: false;
             referencedRelation: "funcionario";
             referencedColumns: ["id_funcionario"];
+          },
+        ];
+      };
+      relatorio: {
+        Row: {
+          datarel: string;
+          detalhes: string | null;
+          id_movimentacao: number | null;
+          id_relatorio: number;
+          tipo: string;
+        };
+        Insert: {
+          datarel?: string;
+          detalhes?: string | null;
+          id_movimentacao?: number | null;
+          id_relatorio?: number;
+          tipo: string;
+        };
+        Update: {
+          datarel?: string;
+          detalhes?: string | null;
+          id_movimentacao?: number | null;
+          id_relatorio?: number;
+          tipo?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "fk_relatorio_mov";
+            columns: ["id_movimentacao"];
+            isOneToOne: false;
+            referencedRelation: "movimentacao";
+            referencedColumns: ["id_movimentacao"];
           },
         ];
       };
