@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="840" viewBox="0 0 1160 840"><title>Diagrama de casos de uso — Estoca</title><defs>
+<marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#1F2933"/></marker>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12" fill="none" stroke="#1F2933" stroke-width="1.4"/></marker>
+<marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L14,7 L0,14 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 18 10" refX="1" refY="5" markerWidth="18" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L9,1 L17,5 L9,9 z" fill="#1F2933"/></marker>
+</defs><rect width="1160" height="840" fill="#FFFFFF"/><text x="580" y="30" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183B56">Diagrama de casos de uso — Estoca</text>
+<rect x="250" y="50" width="680" height="770" rx="6" fill="#F6F8FA" stroke="#1F2933" stroke-width="1.4"/>
+<text x="590" y="76" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#183B56">Sistema Estoca</text>
+<ellipse cx="420" cy="120" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="124.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Criar conta</text>
+<ellipse cx="420" cy="190" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="194.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Entrar no sistema</text>
+<ellipse cx="420" cy="260" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="264.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Sair do sistema</text>
+<ellipse cx="420" cy="330" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="326.425" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Consultar painel</text>
+<text x="420" y="342.675" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">de indicadores</text>
+<ellipse cx="420" cy="410" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="414.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Manter produtos</text>
+<ellipse cx="420" cy="490" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="494.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Registrar entrada</text>
+<ellipse cx="420" cy="570" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="574.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Registrar saída</text>
+<ellipse cx="420" cy="640" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="644.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Consultar movimentações</text>
+<ellipse cx="420" cy="710" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="714.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Manter funcionários</text>
+<ellipse cx="420" cy="780" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="420" y="776.425" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Gerar relatório</text>
+<text x="420" y="792.675" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">de estoque</text>
+<ellipse cx="760" cy="330" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="760" y="326.425" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Ativar ou inativar</text>
+<text x="760" y="342.675" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">produto</text>
+<ellipse cx="760" cy="410" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="760" y="406.425" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Buscar, filtrar e</text>
+<text x="760" y="422.675" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">ordenar produtos</text>
+<ellipse cx="760" cy="570" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="760" y="566.425" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Validar saldo</text>
+<text x="760" y="582.675" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">disponível</text>
+<ellipse cx="760" cy="780" rx="115.0" ry="27.0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.4"/>
+<text x="760" y="784.55" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1F2933">Exportar CSV</text>
+<circle cx="110" cy="120" r="11" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M110.0,131.0 L110.0,162.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M92.0,142.0 L128.0,142.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M110.0,162.0 L95.0,184.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M110.0,162.0 L125.0,184.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="110" y="204" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1F2933">Visitante</text>
+<circle cx="110" cy="470" r="11" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M110.0,481.0 L110.0,512.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M92.0,492.0 L128.0,492.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M110.0,512.0 L95.0,534.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M110.0,512.0 L125.0,534.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="110" y="554" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1F2933">Funcionário</text>
+<text x="110" y="570" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1F2933">autenticado</text>
+<circle cx="1060" cy="330" r="11" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M1060.0,341.0 L1060.0,372.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M1042.0,352.0 L1078.0,352.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M1060.0,372.0 L1045.0,394.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M1060.0,372.0 L1075.0,394.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="1060" y="414" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1F2933">Supabase</text>
+<text x="1060" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1F2933">(Auth + Postgres)</text>
+<path d="M132.0,150.0 L305.0,120.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,150.0 L305.0,190.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,260.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,330.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,410.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,490.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,570.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,640.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,710.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M132.0,500.0 L305.0,780.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M1040.0,362.0 L535.0,120.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M1040.0,362.0 L535.0,190.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M1040.0,362.0 L875.0,570.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<line x1="678.8" y1="349.1" x2="673.0" y2="350.5" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="669.1" y1="351.4" x2="663.2" y2="352.8" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="659.3" y1="353.7" x2="653.5" y2="355.1" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="649.6" y1="356.0" x2="643.8" y2="357.3" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="639.9" y1="358.3" x2="634.0" y2="359.6" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="630.1" y1="360.6" x2="624.3" y2="361.9" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="620.4" y1="362.8" x2="614.6" y2="364.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="610.7" y1="365.1" x2="604.8" y2="366.5" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="600.9" y1="367.4" x2="595.1" y2="368.8" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="591.2" y1="369.7" x2="585.4" y2="371.1" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="581.5" y1="372.0" x2="575.6" y2="373.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="571.7" y1="374.3" x2="565.9" y2="375.7" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="562.0" y1="376.6" x2="556.2" y2="378.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="552.3" y1="378.9" x2="546.4" y2="380.3" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="542.5" y1="381.2" x2="536.7" y2="382.5" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="532.8" y1="383.5" x2="526.9" y2="384.8" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="523.1" y1="385.8" x2="517.2" y2="387.1" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="513.3" y1="388.0" x2="507.5" y2="389.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="503.6" y1="390.3" x2="501.2" y2="390.9" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="511.6,382.8 501.2,390.9 514.1,393.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="600" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4A5868" font-style="italic">«extend»</text>
+<line x1="645.0" y1="410.0" x2="639.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="635.0" y1="410.0" x2="629.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="625.0" y1="410.0" x2="619.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="615.0" y1="410.0" x2="609.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="605.0" y1="410.0" x2="599.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="595.0" y1="410.0" x2="589.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="585.0" y1="410.0" x2="579.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="410.0" x2="569.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="565.0" y1="410.0" x2="559.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="555.0" y1="410.0" x2="549.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="545.0" y1="410.0" x2="539.0" y2="410.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="547.0,404.5 535.0,410.0 547.0,415.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="600" y="400" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4A5868" font-style="italic">«extend»</text>
+<line x1="535.0" y1="570.0" x2="541.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="545.0" y1="570.0" x2="551.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="555.0" y1="570.0" x2="561.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="565.0" y1="570.0" x2="571.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="570.0" x2="581.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="585.0" y1="570.0" x2="591.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="595.0" y1="570.0" x2="601.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="605.0" y1="570.0" x2="611.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="615.0" y1="570.0" x2="621.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="625.0" y1="570.0" x2="631.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="635.0" y1="570.0" x2="641.0" y2="570.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="633.0,575.5 645.0,570.0 633.0,564.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="590" y="562" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4A5868" font-style="italic">«include»</text>
+<line x1="645.0" y1="780.0" x2="639.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="635.0" y1="780.0" x2="629.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="625.0" y1="780.0" x2="619.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="615.0" y1="780.0" x2="609.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="605.0" y1="780.0" x2="599.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="595.0" y1="780.0" x2="589.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="585.0" y1="780.0" x2="579.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="780.0" x2="569.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="565.0" y1="780.0" x2="559.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="555.0" y1="780.0" x2="549.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="545.0" y1="780.0" x2="539.0" y2="780.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="547.0,774.5 535.0,780.0 547.0,785.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="590" y="772" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4A5868" font-style="italic">«extend»</text>
+<line x1="535.0" y1="490.0" x2="541.0" y2="490.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="545.0" y1="490.0" x2="551.0" y2="490.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="555.0" y1="490.0" x2="561.0" y2="490.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="565.0" y1="490.0" x2="571.0" y2="490.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="490.0" x2="575.0" y2="484.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="480.0" x2="575.0" y2="474.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="470.0" x2="575.0" y2="464.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="460.0" x2="575.0" y2="454.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="450.0" x2="575.0" y2="444.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="440.0" x2="575.0" y2="434.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="430.0" x2="575.0" y2="424.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="420.0" x2="575.0" y2="418.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="575.0" y1="418.0" x2="569.0" y2="418.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="565.0" y1="418.0" x2="559.0" y2="418.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="555.0" y1="418.0" x2="549.0" y2="418.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="545.0" y1="418.0" x2="539.0" y2="418.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="547.0,412.5 535.0,418.0 547.0,423.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="585" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868" font-style="italic">«extend»</text>
+<text x="585" y="468" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#4A5868">quantidade inicial</text></svg>

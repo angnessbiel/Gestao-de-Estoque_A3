@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="880" viewBox="0 0 1900 880"><title>BPMN — processo de movimentação de estoque</title><defs>
+<marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#1F2933"/></marker>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12" fill="none" stroke="#1F2933" stroke-width="1.4"/></marker>
+<marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L14,7 L0,14 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 18 10" refX="1" refY="5" markerWidth="18" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L9,1 L17,5 L9,9 z" fill="#1F2933"/></marker>
+</defs><rect width="1900" height="880" fill="#FFFFFF"/><text x="950.0" y="30" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183B56">BPMN — processo de movimentação de estoque</text>
+<rect x="10" y="50" width="1880" height="820" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.6"/>
+<rect x="10" y="50" width="40" height="820" rx="0" fill="#EEF3F7" stroke="#1F2933" stroke-width="1.6"/>
+<text transform="translate(36,460) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#183B56" text-anchor="middle">Controle de estoque — Estoca</text>
+<rect x="50" y="50" width="40" height="240" rx="0" fill="#F6F8FA" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="90" y="50" width="1800" height="240" rx="0" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text transform="translate(76,170.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2933" text-anchor="middle">Operador de estoque</text>
+<rect x="50" y="290" width="40" height="340" rx="0" fill="#F6F8FA" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="90" y="290" width="1800" height="340" rx="0" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text transform="translate(76,460.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2933" text-anchor="middle">Sistema Estoca</text>
+<rect x="50" y="630" width="40" height="240" rx="0" fill="#F6F8FA" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="90" y="630" width="1800" height="240" rx="0" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text transform="translate(76,750.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2933" text-anchor="middle">Gestor</text>
+<circle cx="140" cy="180" r="17" fill="#FFFFFF" stroke="#2E7D4F" stroke-width="2"/>
+<text x="140" y="212.8375" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">Pedido de entrada</text>
+<text x="140" y="227.2125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">ou saída</text>
+<rect x="210.0" y="148.0" width="150" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="285" y="176.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Conferir o cadastro</text>
+<text x="285" y="191.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">do produto</text>
+<path d="M430,156 L454,180 L430,204 L406,180 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M422,172 L438,188 M438,172 L422,188" stroke="#1F2933" stroke-width="2.2"/>
+<text x="430" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Produto cadastrado?</text>
+<rect x="485.0" y="84.0" width="150" height="56" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="560" y="108.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Cadastrar produto</text>
+<text x="560" y="123.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">(SKU, nome, mínimo)</text>
+<rect x="615.0" y="144.0" width="170" height="72" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="700" y="169.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Lançar movimentação</text>
+<text x="700" y="184.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">(produto, responsável,</text>
+<text x="700" y="199.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">tipo, quantidade)</text>
+<rect x="830.0" y="175.0" width="140" height="50" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="900" y="204.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Corrigir os dados</text>
+<path d="M157.0,180.0 L200.0,180.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="210.0,180.0 198.0,185.5 198.0,174.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M360.0,180.0 L396.0,180.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="406.0,180.0 394.0,185.5 394.0,174.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M454.0,180.0 L605.0,180.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="615.0,180.0 603.0,185.5 603.0,174.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="535" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#B35A10">sim</text>
+<path d="M430.0,156.0 L430.0,112.0 L475.0,112.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="485.0,112.0 473.0,117.5 473.0,106.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="415" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#B35A10">não</text>
+<path d="M635.0,112.0 L700.0,112.0 L700.0,134.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="700.0,144.0 694.5,132.0 705.5,132.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<rect x="625.0" y="418.0" width="150" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="700" y="446.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Validar dados</text>
+<text x="700" y="461.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">do formulário</text>
+<path d="M860,426 L884,450 L860,474 L836,450 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M852,442 L868,458 M868,442 L852,458" stroke="#1F2933" stroke-width="2.2"/>
+<text x="860" y="496" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Dados válidos?</text>
+<path d="M990,426 L1014,450 L990,474 L966,450 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M982,442 L998,458 M998,442 L982,458" stroke="#1F2933" stroke-width="2.2"/>
+<text x="990" y="496" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Tipo?</text>
+<rect x="1060.0" y="323.0" width="140" height="54" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1130" y="354.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Somar ao saldo</text>
+<path d="M1130,506 L1154,530 L1130,554 L1106,530 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M1122,522 L1138,538 M1138,522 L1122,538" stroke="#1F2933" stroke-width="2.2"/>
+<text x="1160" y="495" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1F2933">Saldo suficiente?</text>
+<rect x="1220.0" y="503.0" width="140" height="54" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1290" y="534.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Subtrair do saldo</text>
+<circle cx="1130" cy="598" r="17" fill="#FFFFFF" stroke="#B3261E" stroke-width="4"/>
+<path d="M1123,605 L1127,592 L1132,600 L1137,590" stroke="#B3261E" stroke-width="2" fill="none"/>
+<text x="1160" y="596.8375" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1F2933">Saída recusada:</text>
+<text x="1160" y="611.2125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1F2933">estoque insuficiente</text>
+<path d="M1420,426 L1444,450 L1420,474 L1396,450 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M1412,442 L1428,458 M1428,442 L1412,458" stroke="#1F2933" stroke-width="2.2"/>
+<rect x="1475.0" y="418.0" width="170" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1560" y="446.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Registrar no histórico</text>
+<text x="1560" y="461.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">e atualizar o painel</text>
+<path d="M1710,426 L1734,450 L1710,474 L1686,450 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<path d="M1702,442 L1718,458 M1718,442 L1702,458" stroke="#1F2933" stroke-width="2.2"/>
+<text x="1710" y="416" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Abaixo do mínimo?</text>
+<circle cx="1830" cy="450" r="17" fill="#FFFFFF" stroke="#1F2933" stroke-width="4"/>
+<text x="1830" y="482.8375" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">Movimentação</text>
+<text x="1830" y="497.2125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">concluída</text>
+<path d="M1526,317 L1526,357 A34,9 0 0 0 1594,357 L1594,317" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/><ellipse cx="1560" cy="317" rx="34" ry="9" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="1606" y="333.8375" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1F2933">Banco de dados</text>
+<text x="1606" y="348.2125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1F2933">(Supabase)</text>
+<line x1="1560.0" y1="418.0" x2="1560.0" y2="415.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="411.0" x2="1560.0" y2="408.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="404.0" x2="1560.0" y2="401.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="397.0" x2="1560.0" y2="394.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="390.0" x2="1560.0" y2="387.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="383.0" x2="1560.0" y2="380.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="376.0" x2="1560.0" y2="373.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="1560.0" y1="369.0" x2="1560.0" y2="366.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="1565.5,378.0 1560.0,366.0 1554.5,378.0" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<path d="M700.0,216.0 L700.0,408.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="700.0,418.0 694.5,406.0 705.5,406.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M775.0,450.0 L826.0,450.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="836.0,450.0 824.0,455.5 824.0,444.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M860.0,426.0 L860.0,235.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="860.0,225.0 865.5,237.0 854.5,237.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="872" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#B35A10">não</text>
+<path d="M830.0,200.0 L795.0,200.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="785.0,200.0 797.0,194.5 797.0,205.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M884.0,450.0 L956.0,450.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="966.0,450.0 954.0,455.5 954.0,444.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="925" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#B35A10">sim</text>
+<path d="M990.0,426.0 L990.0,350.0 L1050.0,350.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1060.0,350.0 1048.0,355.5 1048.0,344.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="1000" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#B35A10">entrada</text>
+<path d="M990.0,474.0 L990.0,530.0 L1096.0,530.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1106.0,530.0 1094.0,535.5 1094.0,524.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="1000" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#B35A10">saída</text>
+<path d="M1154.0,530.0 L1210.0,530.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1220.0,530.0 1208.0,535.5 1208.0,524.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="1188" y="522" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#B35A10">sim</text>
+<path d="M1130.0,554.0 L1130.0,571.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1130.0,581.0 1124.5,569.0 1135.5,569.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="1118" y="572" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#B35A10">não</text>
+<path d="M1200.0,350.0 L1420.0,350.0 L1420.0,416.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1420.0,426.0 1414.5,414.0 1425.5,414.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M1360.0,530.0 L1420.0,530.0 L1420.0,484.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1420.0,474.0 1425.5,486.0 1414.5,486.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M1444.0,450.0 L1465.0,450.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1475.0,450.0 1463.0,455.5 1463.0,444.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M1645.0,450.0 L1676.0,450.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1686.0,450.0 1674.0,455.5 1674.0,444.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M1734.0,450.0 L1803.0,450.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1813.0,450.0 1801.0,455.5 1801.0,444.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="1772" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#B35A10">não</text>
+<path d="M1710.0,474.0 L1710.0,708.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1710.0,718.0 1704.5,706.0 1715.5,706.0" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<text x="1722" y="610" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#B35A10">sim</text>
+<rect x="1630.0" y="718.0" width="160" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1710" y="746.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Analisar alerta de</text>
+<text x="1710" y="761.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">reposição no painel</text>
+<rect x="1420.0" y="718.0" width="160" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1500" y="746.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Solicitar reposição</text>
+<text x="1500" y="761.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">ao fornecedor</text>
+<circle cx="1330" cy="750" r="17" fill="#FFFFFF" stroke="#1F2933" stroke-width="4"/>
+<text x="1330" y="790.025" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">Reposição solicitada</text>
+<path d="M1630.0,750.0 L1590.0,750.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1580.0,750.0 1592.0,744.5 1592.0,755.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M1420.0,750.0 L1357.0,750.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="1347.0,750.0 1359.0,744.5 1359.0,755.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<rect x="1080" y="720" width="150" height="46" rx="0" fill="none" stroke="none" stroke-width="1.4"/>
+<path d="M1090.0,724.0 L1080.0,724.0 L1080.0,770.0 L1090.0,770.0" fill="none" stroke="#1F2933" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="1090" y="742.8375" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1F2933">A mercadoria chega como</text>
+<text x="1090" y="757.2125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1F2933">novo pedido de entrada</text>
+<line x1="1230.0" y1="750.0" x2="1233.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1237.0" y1="750.0" x2="1240.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1244.0" y1="750.0" x2="1247.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1251.0" y1="750.0" x2="1254.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1258.0" y1="750.0" x2="1261.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1265.0" y1="750.0" x2="1268.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1272.0" y1="750.0" x2="1275.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1279.0" y1="750.0" x2="1282.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1286.0" y1="750.0" x2="1289.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1293.0" y1="750.0" x2="1296.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1300.0" y1="750.0" x2="1303.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<line x1="1307.0" y1="750.0" x2="1310.0" y2="750.0" stroke="#1F2933" stroke-width="1.1" stroke-linecap="butt"/>
+<circle cx="140" cy="750" r="17" fill="#FFFFFF" stroke="#2E7D4F" stroke-width="2"/>
+<circle cx="140" cy="750" r="11" fill="none" stroke="#1F2933" stroke-width="1.2"/><path d="M140,743 L140,750 L145,753" stroke="#1F2933" stroke-width="1.3" fill="none"/>
+<text x="140" y="782.8375" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">Fechamento</text>
+<text x="140" y="797.2125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">do período</text>
+<rect x="245.0" y="718.0" width="150" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="320" y="746.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Gerar relatório</text>
+<text x="320" y="761.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">por período</text>
+<rect x="455.0" y="718.0" width="130" height="64" rx="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="520" y="754.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933">Exportar CSV</text>
+<circle cx="680" cy="750" r="17" fill="#FFFFFF" stroke="#1F2933" stroke-width="4"/>
+<text x="680" y="790.025" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1F2933">Relatório exportado</text>
+<path d="M157.0,750.0 L235.0,750.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="245.0,750.0 233.0,755.5 233.0,744.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M395.0,750.0 L445.0,750.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="455.0,750.0 443.0,755.5 443.0,744.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M585.0,750.0 L653.0,750.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="663.0,750.0 651.0,755.5 651.0,744.5" fill="#1F2933" stroke="#1F2933" stroke-width="1.2"/></svg>

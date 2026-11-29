@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="830" viewBox="0 0 1220 830"><title>Diagrama de classes — Estoca</title><defs>
+<marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#1F2933"/></marker>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12" fill="none" stroke="#1F2933" stroke-width="1.4"/></marker>
+<marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L14,7 L0,14 z" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 18 10" refX="1" refY="5" markerWidth="18" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L9,1 L17,5 L9,9 z" fill="#1F2933"/></marker>
+</defs><rect width="1220" height="830" fill="#FFFFFF"/><text x="610" y="30" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183B56">Diagrama de classes — Estoca</text>
+<rect x="40" y="60" width="300" height="34" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="190.0" y="82" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Funcionario</text>
+<rect x="40" y="94" width="300" height="128" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="50" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_funcionario: BIGINT {PK}</text>
+<text x="50" y="133" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ nome: VARCHAR(100)</text>
+<text x="50" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ cpf: CHAR(11) {unique}</text>
+<text x="50" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ telefone: VARCHAR(15) [0..1] {unique}</text>
+<text x="50" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ funcao: VARCHAR(50)</text>
+<text x="50" y="209" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ login: VARCHAR(100) [0..1] {unique}</text>
+<rect x="40" y="222" width="300" height="33" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="40" y="380" width="300" height="48" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="190.0" y="398" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#DCE6EE" font-style="italic">«Supabase Auth»</text>
+<text x="190.0" y="417" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">UsuarioAuth</text>
+<rect x="40" y="428" width="300" height="52" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="50" y="448" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id: UUID</text>
+<text x="50" y="467" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ email: VARCHAR</text>
+<rect x="40" y="480" width="300" height="71" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="50" y="500" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ signIn()</text>
+<text x="50" y="519" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ signUp()</text>
+<text x="50" y="538" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ signOut()</text>
+<rect x="450" y="60" width="330" height="34" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="615.0" y="82" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Produto</text>
+<rect x="450" y="94" width="330" height="242" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="460" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_produto: BIGINT {PK}</text>
+<text x="460" y="133" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ sku: VARCHAR(50) {unique}</text>
+<text x="460" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ nome: VARCHAR(150) {unique}</text>
+<text x="460" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ categoria: VARCHAR(100) [0..1]</text>
+<text x="460" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ unidade: VARCHAR(10) = 'un'</text>
+<text x="460" y="209" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ preco: NUMERIC(12,2) &gt;= 0</text>
+<text x="460" y="228" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ quantidade: INTEGER &gt;= 0</text>
+<text x="460" y="247" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ quant_min: INTEGER &gt;= 0</text>
+<text x="460" y="266" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ status: BOOLEAN = true</text>
+<text x="460" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ created_by: BIGINT [0..1] {FK}</text>
+<text x="460" y="304" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ created_at: TIMESTAMPTZ</text>
+<text x="460" y="323" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ updated_at: TIMESTAMPTZ</text>
+<rect x="450" y="336" width="330" height="52" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="460" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ stockStatus(): SituacaoEstoque</text>
+<text x="460" y="375" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ stockValue(): decimal</text>
+<rect x="450" y="520" width="330" height="34" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="615.0" y="542" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Movimentacao</text>
+<rect x="450" y="554" width="330" height="185" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="460" y="574" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_movimentacao: BIGINT {PK}</text>
+<text x="460" y="593" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_produto: BIGINT {FK}</text>
+<text x="460" y="612" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_funcionario: BIGINT {FK}</text>
+<text x="460" y="631" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ tipo: TipoMovimentacao</text>
+<text x="460" y="650" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ quantidade: INTEGER &gt; 0</text>
+<text x="460" y="669" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ fornecedor: VARCHAR(150) [0..1]</text>
+<text x="460" y="688" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ destinatario: VARCHAR(150) [0..1]</text>
+<text x="460" y="707" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ observacao: VARCHAR(300) [0..1]</text>
+<text x="460" y="726" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ datamov: TIMESTAMPTZ</text>
+<rect x="450" y="739" width="330" height="33" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="460" y="759" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ aplicarNoSaldo()  «trigger»</text>
+<rect x="900" y="520" width="290" height="34" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="1045.0" y="542" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Relatorio</text>
+<rect x="900" y="554" width="290" height="109" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="910" y="574" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_relatorio: BIGINT {PK}</text>
+<text x="910" y="593" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ tipo: VARCHAR(50)</text>
+<text x="910" y="612" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ datarel: TIMESTAMPTZ</text>
+<text x="910" y="631" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ detalhes: VARCHAR(500) [0..1]</text>
+<text x="910" y="650" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">+ id_movimentacao: BIGINT [0..1] {FK}</text>
+<rect x="900" y="663" width="290" height="33" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="900" y="60" width="220" height="48" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="1010.0" y="78" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#DCE6EE" font-style="italic">«enumeration»</text>
+<text x="1010.0" y="97" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">SituacaoEstoque</text>
+<rect x="900" y="108" width="220" height="71" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="910" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">zerado</text>
+<text x="910" y="147" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">baixo</text>
+<text x="910" y="166" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">ok</text>
+<rect x="900" y="250" width="220" height="48" rx="0" fill="#183B56" stroke="#1F2933" stroke-width="1.4"/>
+<text x="1010.0" y="268" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#DCE6EE" font-style="italic">«enumeration»</text>
+<text x="1010.0" y="287" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#FFFFFF">TipoMovimentacao</text>
+<rect x="900" y="298" width="220" height="52" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.4"/>
+<text x="910" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">entrada</text>
+<text x="910" y="337" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1F2933">saida</text>
+<path d="M340.0,150.0 L450.0,150.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="350" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">0..1</text>
+<text x="440" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#4A5868">0..*</text>
+<text x="395" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933" font-style="italic">cadastra</text>
+<path d="M340.0,220.0 L395.0,220.0 L395.0,640.0 L450.0,640.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="350" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">1</text>
+<text x="440" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#4A5868">0..*</text>
+<text x="404" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1F2933" font-style="italic">responsável</text>
+<path d="M190.0,255.0 L190.0,380.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="198" y="271" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">0..1</text>
+<text x="198" y="374" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">0..1</text>
+<text x="198" y="321.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1F2933" font-style="italic">login = email</text>
+<path d="M615.0,406.0 L615.0,520.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<polygon points="615.0,388.0 620.0,397.0 615.0,406.0 610.0,397.0" fill="#1F2933" stroke="#1F2933" stroke-width="1"/>
+<text x="625" y="414" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">1</text>
+<text x="625" y="512" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">0..*</text>
+<text x="630" y="462.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1F2933" font-style="italic">registra</text>
+<text x="630" y="478.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#4A5868">ON DELETE CASCADE</text>
+<path d="M780.0,640.0 L900.0,640.0" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="790" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868">0..1</text>
+<text x="890" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#4A5868">0..*</text>
+<text x="840" y="658" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1F2933" font-style="italic">origina</text>
+<line x1="780.0" y1="110.0" x2="786.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="790.0" y1="110.0" x2="796.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="800.0" y1="110.0" x2="806.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="810.0" y1="110.0" x2="816.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="820.0" y1="110.0" x2="826.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="830.0" y1="110.0" x2="836.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="110.0" x2="846.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="850.0" y1="110.0" x2="856.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="860.0" y1="110.0" x2="866.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="870.0" y1="110.0" x2="876.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="880.0" y1="110.0" x2="886.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="890.0" y1="110.0" x2="896.0" y2="110.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="888.0,115.5 900.0,110.0 888.0,104.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="840" y="102" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#4A5868" font-style="italic">«usa»</text>
+<line x1="780.0" y1="560.0" x2="786.0" y2="560.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="790.0" y1="560.0" x2="796.0" y2="560.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="800.0" y1="560.0" x2="806.0" y2="560.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="810.0" y1="560.0" x2="816.0" y2="560.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="820.0" y1="560.0" x2="826.0" y2="560.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="830.0" y1="560.0" x2="836.0" y2="560.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="560.0" x2="840.0" y2="554.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="550.0" x2="840.0" y2="544.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="540.0" x2="840.0" y2="534.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="530.0" x2="840.0" y2="524.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="520.0" x2="840.0" y2="514.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="510.0" x2="840.0" y2="504.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="500.0" x2="840.0" y2="494.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="490.0" x2="840.0" y2="484.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="480.0" x2="840.0" y2="474.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="470.0" x2="840.0" y2="464.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="460.0" x2="840.0" y2="454.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="450.0" x2="840.0" y2="444.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="440.0" x2="840.0" y2="434.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="430.0" x2="840.0" y2="424.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="420.0" x2="840.0" y2="414.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="410.0" x2="840.0" y2="404.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="400.0" x2="840.0" y2="394.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="390.0" x2="840.0" y2="384.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="380.0" x2="840.0" y2="374.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="370.0" x2="840.0" y2="364.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="360.0" x2="840.0" y2="354.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="350.0" x2="840.0" y2="344.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="340.0" x2="840.0" y2="334.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="330.0" x2="840.0" y2="324.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="320.0" x2="840.0" y2="314.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="840.0" y1="310.0" x2="846.0" y2="310.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="850.0" y1="310.0" x2="856.0" y2="310.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="860.0" y1="310.0" x2="866.0" y2="310.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="870.0" y1="310.0" x2="876.0" y2="310.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="880.0" y1="310.0" x2="886.0" y2="310.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="890.0" y1="310.0" x2="896.0" y2="310.0" stroke="#1F2933" stroke-width="1.4" stroke-linecap="butt"/>
+<polyline points="888.0,315.5 900.0,310.0 888.0,304.5" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<text x="848" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#4A5868" font-style="italic">«usa»</text>
+<text x="40" y="810" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#4A5868">Associações com multiplicidade em ambos os lados. {PK}, {FK} e {unique} seguem o script de criação v1.1; [0..1] indica coluna que aceita NULL.</text></svg>

@@ -12,6 +12,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
+    "test:integration": "node scripts/require-db-url.mjs && vitest run src/test/integration/database.test.ts",
     "test:watch": "vitest"
   },
   "overrides": {
