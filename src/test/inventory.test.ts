@@ -5,7 +5,7 @@ import {
   movementSchema,
   funcionarioSchema,
   friendlyError,
-} from "./inventory";
+} from "@/lib/inventory";
 
 describe("regras de estoque", () => {
   it("marca como baixo quando quantidade <= mínimo", () => {
